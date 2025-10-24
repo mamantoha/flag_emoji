@@ -1,5 +1,10 @@
 # flag_emoji
 
+[![Crystal CI](https://github.com/mamantoha/flag_emoji/actions/workflows/crystal.yml/badge.svg)](https://github.com/mamantoha/flag_emoji/actions/workflows/crystal.yml)
+[![GitHub release](https://img.shields.io/github/release/mamantoha/flag_emoji.svg)](https://github.com/mamantoha/flag_emoji/releases)
+[![License](https://img.shields.io/github/license/mamantoha/flag_emoji.svg)](https://github.com/mamantoha/flag_emoji/blob/main/LICENSE)
+
+
 A tiny Crystal library that converts a two-letter ISO 3166-1 alpha-2 country code into its corresponding emoji flag.
 It provides a simple, zero-dependency API for turning codes like "US" or "jp" into 🇺🇸 and 🇯🇵.
 
